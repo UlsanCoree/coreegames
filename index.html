@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>고리게임즈 | Coree Games</title>
+  <!-- 추후 Google Search Console 인증 메타태그를 이 아래에 붙여넣으세요 -->
+
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181c24;
+      --text: #e8ecf1;
+      --muted: #9aa4b2;
+      --accent: #4f8cff;
+      --border: #262c38;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+      position: sticky;
+      top: 0;
+      background: rgba(15, 17, 21, 0.92);
+      backdrop-filter: blur(8px);
+    }
+    .nav {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .logo span { color: var(--accent); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--text); }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    .hero {
+      padding: 36px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+      letter-spacing: -0.03em;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+    section {
+      padding: 44px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    section:last-child { border-bottom: none; }
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 18px;
+      color: var(--text);
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .privacy-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .privacy-box h3 {
+      color: var(--text);
+      font-size: 1rem;
+      margin: 18px 0 6px;
+    }
+    .privacy-box h3:first-child { margin-top: 0; }
+    .contact-list {
+      list-style: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .contact-list li { margin-bottom: 8px; }
+    .contact-list strong { color: var(--text); }
+    a.link { color: var(--accent); text-decoration: none; }
+    a.link:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      padding: 28px 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="logo">Coree <span>Games</span></div>
+      <nav>
+        <a href="#about">소개</a>
+        <a href="#games">게임</a>
+        <a href="#privacy">개인정보처리방침</a>
+        <a href="#contact">문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero" id="about">
+      <h1>고리게임즈 (Coree Games)</h1>
+      <p>
+        직관적인 재미와 깊이 있는 플레이 경험을 만드는 대한민국 1인 인디 게임 개발사입니다.<br />
+        모바일 및 PC 플랫폼을 위한 다양한 장르의 오리지널 게임을 개발하고 있습니다.
+      </p>
+    </div>
+
+    <section id="games">
+      <h2>개발 및 출시 예정작</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>히어로 아이들 (Hero Idle)</h3>
+          <p>다양한 영웅 클래스와 몬스터 카드 조합으로 즐기는 2D 스쿼드 오토배틀러 RPG</p>
+        </div>
+        <div class="card">
+          <h3>리틀 히어로즈 (Little Heroes)</h3>
+          <p>전략 보드 메커닉과 부대 전투를 결합한 2D 캐주얼 전략 게임</p>
+        </div>
+        <div class="card">
+          <h3>드래그 슬램 (Drag Slam)</h3>
+          <p>직관적인 드래그 조작과 물리 액션을 즐길 수 있는 2D 아케이드 농구 게임</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2>개인정보처리방침 (Privacy Policy)</h2>
+      <div class="privacy-box">
+        <p>
+          고리게임즈(Coree Games, 이하 "회사")는 이용자의 개인정보를 중요시하며,
+          「개인정보 보호법」 등 관련 법령을 준수합니다. 본 방침은 회사가 제공하는 모든 모바일 및 PC 게임 서비스에 적용됩니다.
+        </p>
+
+        <h3>1. 수집하는 개인정보 항목</h3>
+        <p>
+          회사는 별도의 회원가입 절차를 두지 않으며, 이용자의 이름·주민등록번호 등 민감한 개인정보를 직접 수집하지 않습니다.
+          다만, 서비스 제공 및 광고·결제·오류 분석을 위해 앱 마켓(Google Play, 원스토어, Galaxy Store 등) 및
+          제3자 SDK(Google AdMob, Unity 등)를 통해 광고 ID, 기기 정보, 앱 사용 로그, 결제 확인 정보가 자동으로 처리될 수 있습니다.
+        </p>
+
+        <h3>2. 개인정보의 이용 목적</h3>
+        <p>
+          수집된 비식별 정보는 게임 서비스 제공, 앱 오류 분석 및 품질 개선, 맞춤형 광고 제공 및 부정 이용 방지를 위해서만 사용됩니다.
+        </p>
+
+        <h3>3. 개인정보의 보유 및 파기</h3>
+        <p>
+          회사는 개인정보를 자체 서버에 영구 저장하지 않으며, 이용자가 앱을 삭제할 경우 기기 내 저장된 게임 데이터는 함께 삭제됩니다.
+        </p>
+
+        <h3>4. 이용자의 권리 및 문의처</h3>
+        <p>
+          이용자는 기기 설정을 통해 광고 ID 재설정 및 맞춤형 광고 수신을 거부할 수 있습니다.
+          개인정보 보호와 관련한 모든 문의는 아래 대표 이메일로 연락해 주시면 신속히 안내해 드리겠습니다.
+        </p>
+        <p style="margin-top: 12px;">
+          <strong>시행일자:</strong> 2026년 12월 21일<br />
+          <strong>개인정보 보호책임자:</strong> 고리게임즈 (Coree Games) / <a class="link" href="mailto:korafa@naver.com">korafa@naver.com</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>사업자 및 문의 정보</h2>
+      <ul class="contact-list">
+        <li><strong>상호명:</strong> 고리게임즈 (Coree Games)</li>
+        <li><strong>대표 이메일:</strong> <a class="link" href="mailto:korafa@naver.com">korafa@naver.com</a></li>
+        <li><strong>공식 웹사이트:</strong> <a class="link" href="https://ulsancoree.github.io/coreegames/">https://ulsancoree.github.io/coreegames/</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Coree Games (고리게임즈). All rights reserved.
+  </footer>
+</body>
+</html>
